@@ -1,6 +1,6 @@
 ---
 name: sigmaos-onlyoffice-document-maintenance
-description: Maintain SigmaOS-onlyoffice-document (system): SigmaOS OnlyOffice — Document editor component
+description: "Maintain SigmaOS-onlyoffice-document (system): SigmaOS OnlyOffice — Document editor component"
 ---
 
 # SigmaOS-onlyoffice-document Maintenance & Parity Skill
