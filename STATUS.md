@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS OnlyOffice — Document editor component
+- **Description:** OnlyOffice document editor library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-onlyoffice-document` · Version `0.1.0` · Kind `component` · Category `productivity`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
