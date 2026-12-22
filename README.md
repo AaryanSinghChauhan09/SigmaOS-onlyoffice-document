@@ -1,6 +1,6 @@
 # SigmaOS-onlyoffice-document
 
-- **Description:** SigmaOS OnlyOffice — Document editor component
+- **Description:** OnlyOffice document editor library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~386 non-empty LOC
 - **Tests:** none detected
